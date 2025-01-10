@@ -1,3 +1,5 @@
+まあ本質ではないのでこれを習得する事はあまり役に立ちませんが...
+
 ![image](https://github.com/user-attachments/assets/6d412a3a-5de4-4299-a179-5c5ecefa59de)  
 
 このProjectに入っているキャラクターはUnity内でAnimationを作りやすいようにしてあります  
